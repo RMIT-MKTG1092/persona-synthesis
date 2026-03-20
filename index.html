@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumer Persona Synthesis — Week 5</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 20px; color: #222; background: #fff; }
+    h1 { color: #ba372a; font-size: 1.6rem; margin-bottom: 4px; }
+    h2 { color: #ba372a; font-size: 1.25rem; margin-top: 36px; margin-bottom: 8px; border-bottom: 2px solid #ba372a; padding-bottom: 4px; }
+    h3 { color: #000054; font-size: 1rem; margin-top: 22px; margin-bottom: 6px; }
+    .subtitle { color: #555; font-size: 0.95rem; margin-top: 0; margin-bottom: 20px; }
+    .info-box { background: #f0f7ff; border: 1px solid #cfe3f6; border-radius: 8px; padding: 14px 16px; margin-bottom: 22px; font-size: 0.93rem; }
+    .warn-box { background: #fff7f0; border: 1px solid #f1d4a0; border-radius: 8px; padding: 14px 16px; margin-bottom: 22px; font-size: 0.93rem; }
+    .example-row { background: #fffdf0; font-style: italic; color: #555; font-size: 0.88rem; padding: 10px 12px; border-radius: 6px; margin-bottom: 8px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; margin-top: 16px; font-size: 0.95rem; }
+    .sublabel { font-weight: normal; color: #555; font-size: 0.88rem; display: block; margin-bottom: 6px; }
+    textarea, input[type="text"] {
+      width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px;
+      padding: 10px 12px; font-size: 0.93rem; resize: vertical;
+      font-family: 'Times New Roman', Times, serif; font-style: italic; color: #444;
+    }
+    textarea:focus, input[type="text"]:focus {
+      font-family: Arial, Helvetica, sans-serif; font-style: normal; color: #222;
+      border-color: #ba372a; outline: none;
+    }
+    textarea { min-height: 90px; }
+    .section-box { background: #f9f9f9; border-left: 4px solid #ba372a; border-radius: 0 8px 8px 0; padding: 16px 18px; margin-top: 10px; margin-bottom: 24px; }
+    .jtbd-box { background: #f0f7ff; border: 1px solid #cfe3f6; border-radius: 8px; padding: 14px 16px; margin-top: 10px; }
+    .checklist-box { background: #f0f7ff; border: 1px solid #cfe3f6; border-radius: 8px; padding: 16px 18px; margin-top: 30px; margin-bottom: 24px; }
+    .checklist-box h3 { color: #000054; margin-top: 0; }
+    .checklist-box label { font-weight: normal; margin-top: 8px; display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+    .checklist-box input[type="checkbox"] { margin-top: 3px; flex-shrink: 0; accent-color: #ba372a; width: 16px; height: 16px; }
+    .export-btn { background: #ba372a; color: #fff; border: none; padding: 10px 22px; border-radius: 4px; font-size: 1rem; cursor: pointer; margin-top: 10px; }
+    .export-btn:hover { background: #962e22; }
+    .footer { font-size: 0.75rem; color: #888; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<h1>Consumer Persona Synthesis</h1>
+<p class="subtitle">Activity 5.8 — Week 5 | Product Innovation and Management — MKTG1092</p>
+
+<div class="info-box">
+  <strong>What this form does:</strong> This form walks you through building your complete innovation persona. Your responses are automatically saved as you type. When you are finished, export to Word and save to your Assessment 1 working folder. Your completed persona is the direct source for Section 4 of your Assessment 1 report.
+</div>
+
+<div class="warn-box">
+  <strong>Have these exports open before you begin:</strong> Activity 4.6 Consumer Usage, Occasions and Pain Points export (your primary input), Activity 4.4 Category and Segment Sizing export, and your Activity 5.6 PIC Guardrail Preparation export. Every attribute in your persona must trace to something you found in your consumer research — not to assumption.
+</div>
+
+<!-- PART 1: PROFILE -->
+<h2>Part 1 — Profile</h2>
+<p style="font-size:0.93rem;color:#444;">Create a believable, specific portrait of your target consumer. Use a fictional name. Draw the demographic and lifestyle details from your Activity 4.4 segmentation output and Activity 4.6 research.</p>
+
+<div class="example-row"><strong>Laundry Max example:</strong> Name: Marcus. Age: 34. Location: inner-urban apartment. Occupation: full-time professional. Marcus and his partner both work long hours. Household tasks happen in short, rushed windows — usually Sunday evenings or early weekday mornings. He cares about doing things properly but resents tasks that take longer than they need to. Based on Activity 4.4 segmentation: two-income urban household, sustainability-aware, values both performance and convenience.</div>
+
+<div class="section-box">
+  <label for="p_name">Persona name and age range
+    <span class="sublabel">Choose a fictional first name that feels real. Add an approximate age range based on your segmentation evidence.</span>
+  </label>
+  <input type="text" id="p_name" placeholder="e.g. Marcus, 32–38 years old">
+
+  <label for="p_location">Location and household context
+    <span class="sublabel">Where does this person live and what is their household situation? Trace this to your segmentation evidence.</span>
+  </label>
+  <input type="text" id="p_location" placeholder="e.g. Inner-urban apartment, renting with a partner, no children yet">
+
+  <label for="p_occupation">Occupation and lifestyle
+    <span class="sublabel">What do they do and what does their daily life feel like? Focus on the aspects relevant to your category.</span>
+  </label>
+  <textarea id="p_occupation" placeholder="Describe their occupation and daily lifestyle in 2–3 sentences. Keep it relevant to your category..."></textarea>
+
+  <label for="p_values">Values and attitudes relevant to your category
+    <span class="sublabel">What does this person care about when it comes to your product category? What matters to them when making a purchase decision?</span>
+  </label>
+  <textarea id="p_values" placeholder="Describe their relevant values and attitudes — trace these to your Activity 4.6 consumer research..."></textarea>
+</div>
+
+<!-- PART 2: USAGE CONTEXT -->
+<h2>Part 2 — Usage Context</h2>
+<p style="font-size:0.93rem;color:#444;">Describe when, where, and how your persona actually uses products in your category. Draw directly from your Activity 4.6 occasions mapping.</p>
+
+<div class="example-row"><strong>Laundry Max example:</strong> Marcus does laundry once or twice a week, usually late at night. He uses a concentrated liquid detergent. The detergent lives on a shelf above the machine. He pours from the bottle using the cap as a measure, spills a small amount most times, and occasionally uses too much because he cannot judge the correct dose under low light. Based on Activity 4.6 occasions mapping: primary occasion is evening, solo, at home; secondary occasion is early morning before work.</div>
+
+<div class="section-box">
+  <label for="u_occasions">Primary usage occasions
+    <span class="sublabel">When and where does your persona most commonly use products in your category? Name the specific moments from your Activity 4.6 occasions mapping.</span>
+  </label>
+  <textarea id="u_occasions" placeholder="Describe 1–2 primary usage occasions with context (when, where, how often, solo or with others)..."></textarea>
+
+  <label for="u_context">The specific moment where the problem occurs
+    <span class="sublabel">Describe in detail what happens when the current solution fails your persona. What does that moment look, feel, and sound like?</span>
+  </label>
+  <textarea id="u_context" placeholder="Paint a specific picture of the moment the current solution fails — what happens, why it is frustrating..."></textarea>
+</div>
+
+<!-- PART 3: PAIN POINTS AND JTBD -->
+<h2>Part 3 — Pain Points, Tensions, and Jobs-to-be-Done</h2>
+<p style="font-size:0.93rem;color:#444;">This is the heart of the innovation persona. Draw directly from your Activity 4.6 pain point and tension research.</p>
+
+<div class="example-row"><strong>Laundry Max example — pain points:</strong> His biggest frustration is not the product's cleaning performance — it is the mess and waste of dosing. He tried pods for convenience but switched back when he read about plastic waste. He now lives with a product that works but annoys him every time he uses it. The core tension: sustainable concentrates are frustrating to dose; convenient pods generate waste he feels guilty about. Neither option fully resolves both sides of the trade-off.</div>
+
+<div class="section-box">
+  <label for="pp_functional">Functional frustrations — what does not work
+    <span class="sublabel">What specific practical problems does your persona experience with current solutions? Be concrete — name the exact friction, not a general complaint.</span>
+  </label>
+  <textarea id="pp_functional" placeholder="Name 2–3 specific functional frustrations with current solutions. Trace these to your Activity 4.6 export..."></textarea>
+
+  <label for="pp_tension">The core tension — the trade-off with no good answer
+    <span class="sublabel">What is the underlying trade-off your persona currently has to accept? What do they want that no current product delivers simultaneously?</span>
+  </label>
+  <textarea id="pp_tension" placeholder="Describe the core tension or trade-off your innovation opportunity resolves..."></textarea>
+</div>
+
+<div class="jtbd-box">
+  <h3>Jobs-to-be-done statements</h3>
+  <p style="font-size:0.93rem;color:#444;">Write two jobs-to-be-done statements using the format: "When [situation], I want to [make progress], so I can [desired outcome]." Each statement should trace to a specific finding from your Activity 4.6 research.</p>
+
+  <div class="example-row"><strong>Laundry Max JTBD 1:</strong> "When I am doing a late-night laundry load, I want to dose the detergent accurately in one action, so I can start the machine and move on without cleaning up a spill."</div>
+  <div class="example-row"><strong>Laundry Max JTBD 2:</strong> "When I am choosing a detergent, I want to know the packaging is genuinely low waste, so I can feel confident I am not replacing one environmental problem with another."</div>
+
+  <label for="jtbd1">JTBD Statement 1
+    <span class="sublabel">When [situation], I want to [make progress], so I can [desired outcome].</span>
+  </label>
+  <textarea id="jtbd1" placeholder="When..., I want to..., so I can..." style="min-height:60px;"></textarea>
+
+  <label for="jtbd2">JTBD Statement 2
+    <span class="sublabel">When [situation], I want to [make progress], so I can [desired outcome].</span>
+  </label>
+  <textarea id="jtbd2" placeholder="When..., I want to..., so I can..." style="min-height:60px;"></textarea>
+</div>
+
+<!-- PART 4: NON-NEGOTIABLE REQUIREMENTS -->
+<h2>Part 4 — Non-Negotiable Requirements</h2>
+<p style="font-size:0.93rem;color:#444;">What must a solution deliver for your persona to consider it worth trying? These are minimum conditions — not wish-list features. They directly inform your PIC Guidelines and Constraints section.</p>
+
+<div class="example-row"><strong>Laundry Max example:</strong> (1) The dosing mechanism must work with one hand in poor lighting. (2) The packaging must be visibly refillable and reusable — not just labelled as sustainable. (3) The product must not require Marcus to think about how much to use. These three requirements are the minimum conditions for adoption.</div>
+
+<div class="section-box">
+  <label for="nn_requirements">Non-negotiable requirements — the minimum conditions for adoption
+    <span class="sublabel">Write 2–3 specific, concrete requirements. These are the things your innovation must deliver or your persona will not adopt it. Avoid wish-list language — these are deal-breakers, not nice-to-haves.</span>
+  </label>
+  <textarea id="nn_requirements" placeholder="List 2–3 non-negotiable requirements with enough specificity that a product developer could act on them..."></textarea>
+
+  <label for="nn_success">How your persona will judge success
+    <span class="sublabel">In your persona's own words — what would they say to a friend to explain that this product is worth it?</span>
+  </label>
+  <textarea id="nn_success" placeholder="Write 1–2 sentences describing how your persona would explain that the product has worked for them..."></textarea>
+</div>
+
+<!-- CHECKLIST -->
+<div class="checklist-box">
+  <h3>Before you export — quality check</h3>
+  <label><input type="checkbox" id="chk1"> My persona has a fictional name and is based on segment evidence from Activity 4.4 — not a generic demographic.</label>
+  <label><input type="checkbox" id="chk2"> Every attribute and pain point traces to a specific finding from my Activity 4.6 consumer research.</label>
+  <label><input type="checkbox" id="chk3"> Both JTBD statements are written in the correct format and connect to a real consumer frustration.</label>
+  <label><input type="checkbox" id="chk4"> My non-negotiable requirements are specific enough that a product developer could act on them.</label>
+  <label><input type="checkbox" id="chk5"> My persona describes usage context — when, where, and how — not just who the consumer is.</label>
+  <label><input type="checkbox" id="chk6"> I can see a clear connection between my persona's non-negotiable requirements and my PIC Guidelines and Constraints section.</label>
+</div>
+
+<button class="export-btn" onclick="exportToWord()">Export to Word</button>
+
+<p class="footer">© RMIT University 2026 | MKTG1092 Product Innovation and Management | Activity 5.8</p>
+
+<script>
+  const KEY = 'mktg1092_w5_activity58';
+  const fields = ['p_name','p_location','p_occupation','p_values','u_occasions','u_context','pp_functional','pp_tension','jtbd1','jtbd2','nn_requirements','nn_success'];
+  const checks = ['chk1','chk2','chk3','chk4','chk5','chk6'];
+
+  function save() {
+    const data = {};
+    fields.forEach(id => { data[id] = document.getElementById(id).value; });
+    checks.forEach(id => { data[id] = document.getElementById(id).checked; });
+    localStorage.setItem(KEY, JSON.stringify(data));
+  }
+
+  function load() {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return;
+    const data = JSON.parse(raw);
+    fields.forEach(id => { if (data[id]) document.getElementById(id).value = data[id]; });
+    checks.forEach(id => { if (data[id]) document.getElementById(id).checked = data[id]; });
+  }
+
+  fields.forEach(id => document.getElementById(id).addEventListener('input', save));
+  checks.forEach(id => document.getElementById(id).addEventListener('change', save));
+  load();
+
+  function val(id) { return (document.getElementById(id).value || '').trim(); }
+
+  function row(label, content) {
+    if (!content) return '';
+    return '<h3 style="font-family:Arial,Helvetica,sans-serif;font-size:12pt;font-weight:bold;color:#000054;margin:16px 0 4px 0;">' + label + '</h3>'
+      + '<p style="font-family:Arial,Helvetica,sans-serif;font-size:12pt;color:#222;margin:0 0 8px 0;">' + content.replace(/\n/g,'<br>') + '</p>';
+  }
+
+  function section(title, content) {
+    return '<h2 style="font-family:Arial,Helvetica,sans-serif;font-size:14pt;font-weight:bold;color:#ba372a;margin:24px 0 8px 0;">' + title + '</h2>' + content;
+  }
+
+  function exportToWord() {
+    const s1 = section('Part 1 — Profile',
+      row('Name and age range', val('p_name')) +
+      row('Location and household', val('p_location')) +
+      row('Occupation and lifestyle', val('p_occupation')) +
+      row('Values and attitudes', val('p_values')));
+
+    const s2 = section('Part 2 — Usage Context',
+      row('Primary usage occasions', val('u_occasions')) +
+      row('The moment the problem occurs', val('u_context')));
+
+    const s3 = section('Part 3 — Pain Points, Tensions, and Jobs-to-be-Done',
+      row('Functional frustrations', val('pp_functional')) +
+      row('Core tension', val('pp_tension')) +
+      row('JTBD Statement 1', val('jtbd1')) +
+      row('JTBD Statement 2', val('jtbd2')));
+
+    const s4 = section('Part 4 — Non-Negotiable Requirements',
+      row('Non-negotiable requirements', val('nn_requirements')) +
+      row('How my persona judges success', val('nn_success')));
+
+    const html = '<html><head><meta charset="UTF-8"></head><body style="font-family:Arial,Helvetica,sans-serif;font-size:12pt;color:#222;max-width:800px;margin:auto;padding:30px;">'
+      + '<h1 style="font-family:Arial,Helvetica,sans-serif;font-size:14pt;font-weight:bold;color:#ba372a;">Consumer Persona Synthesis — Week 5</h1>'
+      + '<p style="font-family:Arial,Helvetica,sans-serif;font-size:12pt;color:#555;">Product Innovation and Management — MKTG1092 | RMIT University 2026</p>'
+      + s1 + s2 + s3 + s4
+      + '<p style="font-family:Arial,Helvetica,sans-serif;font-size:10pt;color:#888;margin-top:40px;">© RMIT University 2026</p>'
+      + '</body></html>';
+
+    const blob = new Blob(['\uFEFF' + html], { type: 'application/msword' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'Consumer-Persona-Synthesis-Week5.doc';
+    a.click();
+  }
+</script>
+</body>
+</html>
